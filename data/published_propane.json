@@ -1274,5 +1274,16 @@
     "csst": "3/4-Inch CSST",
     "days": 21.8,
     "date": "2026-12-15"
+  },
+  {
+    "setup_name": "100,000 BTU Load on 500-Gallon Tank (400 Gal) (50 Ft Gas Run)",
+    "slug": "100000-btu-load-on-500-gallon-tank-400-gal-50-ft-gas-run-vaporization-pipe-calculator",
+    "title": "100,000 BTU Load on 500-Gallon Tank (400 Gal) (50 Ft Gas Run) BTU Vaporization, CSST Pipe & Runtime Calculator (2026)",
+    "description": "Calculate exact winter propane vaporization (380,000 BTU/hr @ 0°F), fuel burn (1.09 gal/hr), 400.0-gal runtime (43.7 days), and NFPA 54 3/4-Inch CSST sizing for 100,000 BTU Load on 500-Gallon Tank (400 Gal) (50 Ft Gas Run).",
+    "btu": 100000,
+    "gal_hr": 1.09,
+    "csst": "3/4-Inch CSST",
+    "days": 43.7,
+    "date": "2026-12-16"
   }
 ]
